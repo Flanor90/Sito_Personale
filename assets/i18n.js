@@ -499,6 +499,18 @@
       'scuola.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session.',
       'scuola.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20I%20read%20the%20page%20on%20school%20psychologists%20and%20would%20like%20to%20understand%20whether%20we%20can%20talk%20about%20it.%20I%20would%20prefer%3A%20online%20%2F%20in%20person%20in%20Itri',
 
+      /* --- Pagine di atterraggio per gli annunci (/psicoterapia-ansia/, /psicoterapia-depressione/) --- */
+      'lp.ansia.h1': 'Psychotherapy for anxiety and panic attacks',
+      'lp.depressione.h1': 'Psychotherapy for depression',
+      'lp.presentazione': 'I am Alberto Del Bove, a psychoanalytically oriented psychotherapist (Order of Psychologists of Lazio no. 23754). I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT).',
+      'lp.colloquio.t': 'How the first session works',
+      'lp.colloquio.p': 'It lasts 45 minutes, online or in person in Itri. It is a chance to get to know each other and understand together whether and how to begin. At the end you decide, with no commitment.',
+      'lp.lavoro.t': 'How I work',
+      'lp.lavoro.p': 'I specialised in Psychoanalytic Psychotherapy at SPS in Rome, training in the Analysis of the Demand, an approach that does not stop at the symptom and looks for the meaning of the request for help within the story and contexts of the person who brings it. For you this means that our first piece of work together is understanding what you are really asking, which does not always coincide with the problem you started from. I know online therapy from the inside: at Unobravo I was a psychotherapist, Clinical Team Lead and trainer, and then Clinical Operations Manager for the European markets at BetterHelp.',
+      'lp.dove.t': 'Online or in Itri',
+      'lp.dove.p': 'Online, by video call, from any city in Italy or abroad. In person at my practice in Itri (LT), Via Luigi Pirandello 8, a few minutes from Formia, Gaeta and Fondi. You can also alternate the two.',
+      'lp.approfondisci': 'If you would like to know more, read the full article',
+
 'temi.leggi': 'Read the page',
       'temi.p': 'With adults and couples, online or in person. And then difficulties in relationships, transitions, questions that don\'t have a name yet: we always start from the first session.',
       'temi.title': 'The difficulties I meet most often',
@@ -1079,6 +1091,18 @@
       'scuola.risposta': 'Trabajo con adultos y parejas. Si eres madre o padre, docente o estudiante mayor de edad y sientes la necesidad de hablarlo, puedes escribirme.',
       'scuola.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos.',
       'scuola.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20he%20le%C3%ADdo%20la%20p%C3%A1gina%20sobre%20el%20psic%C3%B3logo%20en%20la%20escuela%20y%20me%20gustar%C3%ADa%20saber%20si%20podemos%20hablarlo.%20Preferir%C3%ADa%3A%20online%20%2F%20en%20la%20consulta%20de%20Itri',
+
+      /* --- Pagine di atterraggio per gli annunci (/psicoterapia-ansia/, /psicoterapia-depressione/) --- */
+      'lp.ansia.h1': 'Psicoterapia para la ansiedad y los ataques de pánico',
+      'lp.depressione.h1': 'Psicoterapia para la depresión',
+      'lp.presentazione': 'Soy Alberto Del Bove, psicoterapeuta de orientación psicoanalítica (Colegio de Psicólogos del Lacio n.º 23754). Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT).',
+      'lp.colloquio.t': 'Cómo funciona la primera sesión',
+      'lp.colloquio.p': 'Dura 45 minutos, online o en la consulta de Itri. Sirve para conocernos y entender juntos si empezar un proceso y cómo. Al final decides tú, sin compromiso.',
+      'lp.lavoro.t': 'Cómo trabajo',
+      'lp.lavoro.p': 'Me especialicé en Psicoterapia Psicoanalítica en la SPS de Roma, formándome en el Análisis de la Demanda, un enfoque que no se detiene en el síntoma y busca el significado de la petición de ayuda dentro de la historia y los contextos de quien la trae. Para ti significa que el primer trabajo, juntos, es entender qué estás pidiendo de verdad, que no siempre coincide con el problema del que partiste. La terapia online la conozco desde dentro: en Unobravo fui psicoterapeuta, Clinical Team Lead y formador, y después Clinical Operations Manager para los mercados europeos en BetterHelp.',
+      'lp.dove.t': 'Online o en Itri',
+      'lp.dove.p': 'Online, por videollamada, desde cualquier ciudad de Italia o desde el extranjero. En persona en mi consulta de Itri (LT), via Luigi Pirandello 8, a pocos minutos de Formia, Gaeta y Fondi. También se pueden alternar las dos modalidades.',
+      'lp.approfondisci': 'Si quieres saber más, lee el artículo completo',
 
 'temi.leggi': 'Leer la página',
       'temi.p': 'Con adultos y parejas, online o presencial. Y además las dificultades en las relaciones, los momentos de cambio, las preguntas que aún no tienen nombre: siempre se empieza por la primera sesión.',

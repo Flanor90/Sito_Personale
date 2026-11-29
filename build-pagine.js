@@ -209,7 +209,7 @@ function componi({ meta, contenuto }, parti) {
   <title>${meta.titolo}</title>
   <meta name="description" content="${meta.descrizione}">
   <meta name="author" content="Alberto Del Bove">
-  <meta name="robots" content="${meta.noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'}">
+  <meta name="robots" content="${meta.robots || (meta.noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large')}">
   <link rel="canonical" href="${url}">
   <link rel="alternate" type="application/rss+xml" title="Articoli di Alberto Del Bove" href="${SITO}/articoli/feed.xml">
 ${alternati}
