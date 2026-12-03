@@ -436,11 +436,11 @@
 
       /* --- Pagina /ansia-e-attacchi-di-panico/: risposta diretta --- */
       'ansia.risposta': 'If you are looking for someone to turn to for anxiety or panic attacks, the right professional is a psychotherapist, who can help you understand where they come from and ease the weight they put on everyday life. I work psychoanalytically with adults and couples, online from anywhere in Italy and abroad, or in person at my practice in Itri (LT). We begin with a 45-minute exploratory session, in which we work out together what is happening to you and whether a course of therapy could help.',
-      'ansia.risposta.modalita': 'I see people online, by video call, wherever they live in Italy or abroad; in person, at my practice in Itri (LT).',
+      'ansia.risposta.modalita': 'I see people online, by video call, wherever they live in Italy or abroad; in person, at my practice in Itri (LT). We begin with a 45-minute exploratory session, free if you book it through this site.',
       'ansia.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20I%20suffer%20from%20anxiety%2Fpanic%20attacks%20and%20would%20like%20to%20understand%20whether%20we%20can%20begin%20a%20course%20of%20therapy.%20I%20would%20prefer%3A%20online%20%2F%20in%20person%20in%20Itri',
             /* --- Pagina depressione: risposta diretta --- */
       'depressione.risposta': 'If everything has felt switched off for a while and you don\'t know who to turn to, the right professional is a psychotherapist.',
-      'depressione.risposta.modalita': 'I see people online from anywhere in Italy and in person at my practice in Itri (LT).',
+      'depressione.risposta.modalita': 'I see people online from anywhere in Italy and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session, free if you book it through this site.',
       'depressione.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20I%20have%20been%20feeling%20low%20for%20a%20while%20and%20would%20like%20to%20understand%20whether%20we%20can%20begin%20a%20course%20of%20therapy.%20I%20would%20prefer%3A%20online%20%2F%20in%20person%20in%20Itri',
 
       /* --- Pagina coppia: risposta diretta --- */
@@ -460,25 +460,25 @@
 
       /* --- Blocchi di risposta diretta: articoli, online, supervisione --- */
       'art.adhd.risposta': 'If you recognise yourself in this distraction and want to understand where it comes from, you can talk it over with a psychotherapist.',
-      'art.adhd.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session.',
+      'art.adhd.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session, free if you book it through this site.',
       'art.adhd.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20I%20read%20the%20article%20on%20adult%20ADHD%20and%20would%20like%20to%20understand%20whether%20we%20can%20begin%20a%20course%20of%20therapy.%20I%20would%20prefer%3A%20online%20%2F%20in%20person%20in%20Itri',
       'art.ansia.risposta': 'If anxiety is taking up more and more of your life and you don\'t know who to turn to, the right professional is a psychotherapist.',
-      'art.ansia.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session.',
+      'art.ansia.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session, free if you book it through this site.',
       'art.ansia.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20I%20suffer%20from%20anxiety%20and%20would%20like%20to%20understand%20whether%20we%20can%20begin%20a%20course%20of%20therapy.%20I%20would%20prefer%3A%20online%20%2F%20in%20person%20in%20Itri',
       'art.burnout.risposta': 'If work is wearing you down and rest is no longer enough, you can talk it over with a psychotherapist.',
-      'art.burnout.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session.',
+      'art.burnout.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session, free if you book it through this site.',
       'art.burnout.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20work%20is%20wearing%20me%20down%20and%20I%20would%20like%20to%20understand%20whether%20we%20can%20begin%20a%20course%20of%20therapy.%20I%20would%20prefer%3A%20online%20%2F%20in%20person%20in%20Itri',
       'art.psicoterapia.risposta': 'If you are thinking about starting psychotherapy and want to understand whether it is right for you, the first step is a conversation.',
-      'art.psicoterapia.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session.',
+      'art.psicoterapia.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session, free if you book it through this site.',
       'art.psicoterapia.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20I%20would%20like%20to%20understand%20whether%20we%20can%20begin%20a%20course%20of%20psychotherapy.%20I%20would%20prefer%3A%20online%20%2F%20in%20person%20in%20Itri',
       'art.relazioni.risposta': 'If the same scene keeps coming back in your relationships, it can be worked on in individual or couples therapy.',
-      'art.relazioni.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session.',
+      'art.relazioni.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session, free if you book it through this site.',
       'art.relazioni.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20the%20same%20script%20keeps%20repeating%20in%20my%20relationships%20and%20I%20would%20like%20to%20understand%20whether%20we%20can%20work%20on%20it.%20I%20would%20prefer%3A%20online%20%2F%20in%20person%20in%20Itri',
       'art.estero.risposta': 'Do you live outside Italy and want therapy in your own language?',
       'art.estero.risposta.modalita': 'I work online with Italians all over the world, and also in English and Spanish.',
       'art.estero.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20I%20live%20abroad%20and%20would%20like%20to%20understand%20whether%20we%20can%20begin%20a%20course%20of%20therapy%20online.',
       'online.risposta': 'If you are looking for a psychotherapist online, you can start from wherever you are, in Italy or abroad.',
-      'online.risposta.modalita': 'Sessions take place by video call, with the same method as in the practice. We begin with a 45-minute exploratory session.',
+      'online.risposta.modalita': 'Sessions take place by video call, with the same method as in the practice. We begin with a 45-minute exploratory session, free if you book it through this site.',
       'online.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20I%20would%20like%20to%20begin%20a%20course%20of%20psychotherapy%20online.',
       'supervisione.risposta': 'If you are looking for supervision on a case or for your team, write to me and we can talk it through.',
       'supervisione.risposta.modalita': 'Supervision takes place online or in person in Itri (LT), individually or in groups.',
@@ -487,16 +487,16 @@
 
       /* --- Blocchi di risposta diretta: test, compendi, guide, scuola --- */
       'test.risposta': 'If a test has got you thinking and you want to understand better what is happening to you, you can talk it over with a psychotherapist.',
-      'test.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session.',
+      'test.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session, free if you book it through this site.',
       'test.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20I%20took%20one%20of%20the%20tests%20on%20the%20website%20and%20would%20like%20to%20understand%20whether%20we%20can%20begin%20a%20course%20of%20therapy.%20I%20would%20prefer%3A%20online%20%2F%20in%20person%20in%20Itri',
       'compendi.risposta': 'If, as you read, you recognise yourself in these themes and want to talk to someone, you can write to me.',
-      'compendi.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session.',
+      'compendi.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session, free if you book it through this site.',
       'compendi.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20I%20saw%20the%20compendia%20on%20the%20website%20and%20would%20like%20to%20understand%20whether%20we%20can%20begin%20a%20course%20of%20therapy.%20I%20would%20prefer%3A%20online%20%2F%20in%20person%20in%20Itri',
       'guida.ia.risposta': 'If you notice it is easier to confide in a machine than in a person, we can start right there.',
-      'guida.ia.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session.',
+      'guida.ia.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session, free if you book it through this site.',
       'guida.ia.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20I%20read%20the%20guide%20on%20artificial%20intelligence%20and%20would%20like%20to%20understand%20whether%20we%20can%20begin%20a%20course%20of%20therapy.%20I%20would%20prefer%3A%20online%20%2F%20in%20person%20in%20Itri',
       'scuola.risposta': 'I work with adults and couples. If you are a parent, a teacher or an adult student and feel the need to talk it over, you can write to me.',
-      'scuola.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session.',
+      'scuola.risposta.modalita': 'I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT). We begin with a 45-minute exploratory session, free if you book it through this site.',
       'scuola.risposta.wa.href': 'https://wa.me/393455032318?text=Good%20morning%20Dr.%20Del%20Bove%2C%20I%20read%20the%20page%20on%20school%20psychologists%20and%20would%20like%20to%20understand%20whether%20we%20can%20talk%20about%20it.%20I%20would%20prefer%3A%20online%20%2F%20in%20person%20in%20Itri',
 
       /* --- Pagine di atterraggio per gli annunci (/psicoterapia-ansia/, /psicoterapia-depressione/) --- */
@@ -504,7 +504,7 @@
       'lp.depressione.h1': 'Psychotherapy for depression',
       'lp.presentazione': 'I am Alberto Del Bove, a psychoanalytically oriented psychotherapist (Order of Psychologists of Lazio no. 23754). I see people online from anywhere in Italy and abroad, and in person at my practice in Itri (LT).',
       'lp.colloquio.t': 'How the first session works',
-      'lp.colloquio.p': 'It lasts 45 minutes, online or in person in Itri. It is a chance to get to know each other and understand together whether and how to begin. At the end you decide, with no commitment.',
+      'lp.colloquio.p': 'It lasts 45 minutes, online or in person in Itri, and is free if you book it through this site. It is a chance to get to know each other and understand together whether and how to begin. At the end you decide, with no commitment.',
       'lp.lavoro.t': 'How I work',
       'lp.lavoro.p': 'I specialised in Psychoanalytic Psychotherapy at SPS in Rome, training in the Analysis of the Demand, an approach that does not stop at the symptom and looks for the meaning of the request for help within the story and contexts of the person who brings it. For you this means that our first piece of work together is understanding what you are really asking, which does not always coincide with the problem you started from. I know online therapy from the inside: at Unobravo I was a psychotherapist, Clinical Team Lead and trainer, and then Clinical Operations Manager for the European markets at BetterHelp.',
       'lp.dove.t': 'Online or in Itri',
@@ -1029,11 +1029,11 @@
 
       /* --- Pagina /ansia-e-attacchi-di-panico/: risposta diretta --- */
       'ansia.risposta': 'Si buscas a quién acudir por la ansiedad o los ataques de pánico, la figura indicada es el psicoterapeuta, que puede ayudarte a entender de dónde nacen y a reducir su peso en la vida diaria. Trabajo con orientación psicoanalítica con adultos y parejas, online desde toda Italia y desde el extranjero o en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos, en la que entendemos juntos qué te está pasando y si un proceso terapéutico puede serte útil.',
-      'ansia.risposta.modalita': 'Atiendo online, por videollamada, a quien vive en cualquier parte de Italia o en el extranjero; en persona, en mi consulta de Itri (LT).',
+      'ansia.risposta.modalita': 'Atiendo online, por videollamada, a quien vive en cualquier parte de Italia o en el extranjero; en persona, en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos, gratuita si la reservas desde esta web.',
       'ansia.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20sufro%20de%20ansiedad%2Fataques%20de%20p%C3%A1nico%20y%20me%20gustar%C3%ADa%20saber%20si%20podemos%20empezar%20un%20proceso%20terap%C3%A9utico.%20Preferir%C3%ADa%3A%20online%20%2F%20en%20la%20consulta%20de%20Itri',
             /* --- Pagina depressione: risposta diretta --- */
       'depressione.risposta': 'Si desde hace tiempo todo parece apagado y no sabes a quién acudir, la figura indicada es el psicoterapeuta.',
-      'depressione.risposta.modalita': 'Atiendo online desde toda Italia y en mi consulta de Itri (LT).',
+      'depressione.risposta.modalita': 'Atiendo online desde toda Italia y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos, gratuita si la reservas desde esta web.',
       'depressione.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20desde%20hace%20un%20tiempo%20me%20siento%20deca%C3%ADdo%20y%20me%20gustar%C3%ADa%20saber%20si%20podemos%20empezar%20un%20proceso%20terap%C3%A9utico.%20Preferir%C3%ADa%3A%20online%20%2F%20en%20la%20consulta%20de%20Itri',
 
       /* --- Pagina coppia: risposta diretta --- */
@@ -1053,25 +1053,25 @@
 
       /* --- Blocchi di risposta diretta: articoli, online, supervisione --- */
       'art.adhd.risposta': 'Si te reconoces en esta distracción y quieres entender de dónde viene, puedes hablarlo con un psicoterapeuta.',
-      'art.adhd.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos.',
+      'art.adhd.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos, gratuita si la reservas desde esta web.',
       'art.adhd.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20he%20le%C3%ADdo%20el%20art%C3%ADculo%20sobre%20el%20TDAH%20en%20adultos%20y%20me%20gustar%C3%ADa%20saber%20si%20podemos%20empezar%20un%20proceso%20terap%C3%A9utico.%20Preferir%C3%ADa%3A%20online%20%2F%20en%20la%20consulta%20de%20Itri',
       'art.ansia.risposta': 'Si la ansiedad te está quitando espacio y no sabes a quién acudir, la figura indicada es el psicoterapeuta.',
-      'art.ansia.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos.',
+      'art.ansia.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos, gratuita si la reservas desde esta web.',
       'art.ansia.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20sufro%20de%20ansiedad%20y%20me%20gustar%C3%ADa%20saber%20si%20podemos%20empezar%20un%20proceso%20terap%C3%A9utico.%20Preferir%C3%ADa%3A%20online%20%2F%20en%20la%20consulta%20de%20Itri',
       'art.burnout.risposta': 'Si el trabajo te está consumiendo y el descanso ya no basta, puedes hablarlo con un psicoterapeuta.',
-      'art.burnout.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos.',
+      'art.burnout.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos, gratuita si la reservas desde esta web.',
       'art.burnout.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20el%20trabajo%20me%20est%C3%A1%20consumiendo%20y%20me%20gustar%C3%ADa%20saber%20si%20podemos%20empezar%20un%20proceso%20terap%C3%A9utico.%20Preferir%C3%ADa%3A%20online%20%2F%20en%20la%20consulta%20de%20Itri',
       'art.psicoterapia.risposta': 'Si estás pensando en empezar una psicoterapia y quieres saber si es para ti, el primer paso es una conversación.',
-      'art.psicoterapia.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos.',
+      'art.psicoterapia.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos, gratuita si la reservas desde esta web.',
       'art.psicoterapia.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20me%20gustar%C3%ADa%20saber%20si%20podemos%20empezar%20un%20proceso%20de%20psicoterapia.%20Preferir%C3%ADa%3A%20online%20%2F%20en%20la%20consulta%20de%20Itri',
       'art.relazioni.risposta': 'Si en tus relaciones vuelve siempre la misma escena, se puede trabajar en una terapia individual o de pareja.',
-      'art.relazioni.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos.',
+      'art.relazioni.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos, gratuita si la reservas desde esta web.',
       'art.relazioni.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20en%20mis%20relaciones%20se%20repite%20siempre%20el%20mismo%20guion%20y%20me%20gustar%C3%ADa%20saber%20si%20podemos%20trabajarlo.%20Preferir%C3%ADa%3A%20online%20%2F%20en%20la%20consulta%20de%20Itri',
       'art.estero.risposta': '¿Vives fuera de Italia y quieres hacer terapia en tu idioma?',
       'art.estero.risposta.modalita': 'Trabajo online con italianos de todo el mundo, también en inglés y español.',
       'art.estero.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20vivo%20en%20el%20extranjero%20y%20me%20gustar%C3%ADa%20saber%20si%20podemos%20empezar%20un%20proceso%20terap%C3%A9utico%20online.',
       'online.risposta': 'Si buscas un psicoterapeuta online, puedes empezar desde donde estés, en Italia o en el extranjero.',
-      'online.risposta.modalita': 'Las sesiones son por videollamada, con el mismo método que en la consulta. Se empieza con una sesión de conocimiento de 45 minutos.',
+      'online.risposta.modalita': 'Las sesiones son por videollamada, con el mismo método que en la consulta. Se empieza con una sesión de conocimiento de 45 minutos, gratuita si la reservas desde esta web.',
       'online.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20me%20gustar%C3%ADa%20empezar%20un%20proceso%20de%20psicoterapia%20online.',
       'supervisione.risposta': 'Si buscas un espacio de supervisión sobre un caso o para tu equipo, escríbeme y lo hablamos.',
       'supervisione.risposta.modalita': 'La supervisión se hace online o en persona en Itri (LT), individual o en grupo.',
@@ -1080,16 +1080,16 @@
 
       /* --- Blocchi di risposta diretta: test, compendi, guide, scuola --- */
       'test.risposta': 'Si un test te ha hecho pensar y quieres entender mejor qué te está pasando, puedes hablarlo con un psicoterapeuta.',
-      'test.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos.',
+      'test.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos, gratuita si la reservas desde esta web.',
       'test.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20he%20hecho%20uno%20de%20los%20tests%20de%20la%20web%20y%20me%20gustar%C3%ADa%20saber%20si%20podemos%20empezar%20un%20proceso%20terap%C3%A9utico.%20Preferir%C3%ADa%3A%20online%20%2F%20en%20la%20consulta%20de%20Itri',
       'compendi.risposta': 'Si al leer te reconoces en estos temas y quieres hablarlo con alguien, puedes escribirme.',
-      'compendi.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos.',
+      'compendi.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos, gratuita si la reservas desde esta web.',
       'compendi.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20he%20visto%20los%20compendios%20en%20la%20web%20y%20me%20gustar%C3%ADa%20saber%20si%20podemos%20empezar%20un%20proceso%20terap%C3%A9utico.%20Preferir%C3%ADa%3A%20online%20%2F%20en%20la%20consulta%20de%20Itri',
       'guida.ia.risposta': 'Si te das cuenta de que es más fácil confiarte a una máquina que a una persona, podemos empezar justo por ahí.',
-      'guida.ia.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos.',
+      'guida.ia.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos, gratuita si la reservas desde esta web.',
       'guida.ia.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20he%20le%C3%ADdo%20la%20gu%C3%ADa%20sobre%20la%20inteligencia%20artificial%20y%20me%20gustar%C3%ADa%20saber%20si%20podemos%20empezar%20un%20proceso%20terap%C3%A9utico.%20Preferir%C3%ADa%3A%20online%20%2F%20en%20la%20consulta%20de%20Itri',
       'scuola.risposta': 'Trabajo con adultos y parejas. Si eres madre o padre, docente o estudiante mayor de edad y sientes la necesidad de hablarlo, puedes escribirme.',
-      'scuola.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos.',
+      'scuola.risposta.modalita': 'Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT). Se empieza con una sesión de conocimiento de 45 minutos, gratuita si la reservas desde esta web.',
       'scuola.risposta.wa.href': 'https://wa.me/393455032318?text=Buenos%20d%C3%ADas%2C%20Dr.%20Del%20Bove%3A%20he%20le%C3%ADdo%20la%20p%C3%A1gina%20sobre%20el%20psic%C3%B3logo%20en%20la%20escuela%20y%20me%20gustar%C3%ADa%20saber%20si%20podemos%20hablarlo.%20Preferir%C3%ADa%3A%20online%20%2F%20en%20la%20consulta%20de%20Itri',
 
       /* --- Pagine di atterraggio per gli annunci (/psicoterapia-ansia/, /psicoterapia-depressione/) --- */
@@ -1097,7 +1097,7 @@
       'lp.depressione.h1': 'Psicoterapia para la depresión',
       'lp.presentazione': 'Soy Alberto Del Bove, psicoterapeuta de orientación psicoanalítica (Colegio de Psicólogos del Lacio n.º 23754). Atiendo online desde toda Italia y desde el extranjero, y en mi consulta de Itri (LT).',
       'lp.colloquio.t': 'Cómo funciona la primera sesión',
-      'lp.colloquio.p': 'Dura 45 minutos, online o en la consulta de Itri. Sirve para conocernos y entender juntos si empezar un proceso y cómo. Al final decides tú, sin compromiso.',
+      'lp.colloquio.p': 'Dura 45 minutos, online o en la consulta de Itri, y es gratuita si la reservas desde esta web. Sirve para conocernos y entender juntos si empezar un proceso y cómo. Al final decides tú, sin compromiso.',
       'lp.lavoro.t': 'Cómo trabajo',
       'lp.lavoro.p': 'Me especialicé en Psicoterapia Psicoanalítica en la SPS de Roma, formándome en el Análisis de la Demanda, un enfoque que no se detiene en el síntoma y busca el significado de la petición de ayuda dentro de la historia y los contextos de quien la trae. Para ti significa que el primer trabajo, juntos, es entender qué estás pidiendo de verdad, que no siempre coincide con el problema del que partiste. La terapia online la conozco desde dentro: en Unobravo fui psicoterapeuta, Clinical Team Lead y formador, y después Clinical Operations Manager para los mercados europeos en BetterHelp.',
       'lp.dove.t': 'Online o en Itri',

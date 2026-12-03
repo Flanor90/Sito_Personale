@@ -71,7 +71,7 @@
       ok: 'Ho ricevuto la tua richiesta, grazie. Ti rispondo io personalmente, di solito entro poche ore.',
       posta: 'Si sta aprendo il tuo programma di posta con il messaggio già pronto. Se non succede nulla, scrivimi a ',
       postaWa: ' oppure su WhatsApp.', orarioScelto: 'Orario scelto per il colloquio (ora italiana): ',
-      barra: 'Colloquio conoscitivo, 45 minuti', ariaWa: 'Scrivimi su WhatsApp'
+      barra: 'Colloquio conoscitivo gratuito', ariaWa: 'Scrivimi su WhatsApp'
     },
     en: {
       comeIncontrarci: 'How would you prefer to meet?', online: 'Online', studio: 'In person in Itri', nonSo: 'Not sure yet',
@@ -96,7 +96,7 @@
       ok: 'I have received your request, thank you. I will reply personally, usually within a few hours.',
       posta: 'Your email program is opening with the message ready. If nothing happens, write to me at ',
       postaWa: ' or on WhatsApp.', orarioScelto: 'Chosen time for the session (Italian time): ',
-      barra: 'Introductory session, 45 minutes', ariaWa: 'Write to me on WhatsApp'
+      barra: 'Free introductory session', ariaWa: 'Write to me on WhatsApp'
     },
     es: {
       comeIncontrarci: '¿Cómo prefieres que nos veamos?', online: 'Online', studio: 'En la consulta de Itri', nonSo: 'Aún no lo sé',
@@ -121,7 +121,7 @@
       ok: 'He recibido tu solicitud, gracias. Te respondo yo personalmente, normalmente en pocas horas.',
       posta: 'Se está abriendo tu programa de correo con el mensaje listo. Si no pasa nada, escríbeme a ',
       postaWa: ' o por WhatsApp.', orarioScelto: 'Horario elegido para la sesión (hora de Italia): ',
-      barra: 'Sesión de conocimiento, 45 minutos', ariaWa: 'Escríbeme por WhatsApp'
+      barra: 'Sesión de conocimiento gratuita', ariaWa: 'Escríbeme por WhatsApp'
     }
   };
   var T = TESTI[LINGUA];
